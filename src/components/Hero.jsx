@@ -1,22 +1,6 @@
-import { useEffect, useState } from 'react';
 import { FaLinkedin, FaGithub, FaEnvelope } from 'react-icons/fa';
 
 const Hero = () => {
-  const [isProfilePinned, setIsProfilePinned] = useState(false);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      if (typeof window === 'undefined') return;
-      const scrollY = window.scrollY || window.pageYOffset || 0;
-
-      // Pin the profile image once the user scrolls past part of the hero
-      setIsProfilePinned(scrollY > 260);
-    };
-
-    handleScroll();
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
   const scrollToSection = (id) => {
     const element = document.getElementById(id);
     if (element) {
@@ -97,15 +81,9 @@ const Hero = () => {
 
         {/* Right Side - Deep Black */}
         <div className="bg-black flex flex-col items-center justify-center px-4 sm:px-6 md:px-12 lg:px-16 py-12 sm:py-20 md:py-0 relative min-h-[280px] md:min-h-0">
-          {/* Portrait Image - Overlapping; on mobile centered, animates to corner on scroll */}
+          {/* Portrait Image - Overlapping; on mobile centered */}
           <div className="relative w-full h-full flex items-center justify-center">
-            <div
-              className={`overflow-hidden transition-all duration-500 ease-out ${
-                isProfilePinned
-                  ? 'fixed right-4 bottom-4 sm:right-6 sm:bottom-6 z-40 w-20 h-28 sm:w-24 sm:h-32 rounded-xl shadow-[0_8px_24px_rgba(0,0,0,0.6)] border-2 border-white'
-                  : 'w-56 h-72 sm:w-64 sm:h-80 md:w-96 md:h-[28.8rem] lg:w-[28.8rem] lg:h-[33.6rem] relative mx-auto md:mx-0 md:-ml-24'
-              }`}
-            >
+            <div className="w-56 h-72 sm:w-64 sm:h-80 md:w-96 md:h-[28.8rem] lg:w-[28.8rem] lg:h-[33.6rem] overflow-hidden relative mx-auto md:mx-0 md:-ml-24">
               <img 
                 src="/profile-image.png" 
                 alt="Devansh Mathur" 

@@ -81,12 +81,12 @@ const Projects = () => {
       codeUrl: 'https://github.com/Devanshmathur-git-hub/Porfolio-',
     },
     {
-      title: 'Portfolio_2 (New Version)',
+      title: 'Portfolio (Current)',
       description:
         'Modern portfolio website focused on full-stack projects with improved performance, responsive UI, and better overall user experience.',
       technologies: ['React.js', 'Tailwind CSS', 'Frontend Development'],
       image: '/project-images/portfolio-2.png',
-      codeUrl: 'https://github.com/Devanshmathur-git-hub/Porfolio_2',
+      codeUrl: 'https://github.com/Devanshmathur-git-hub/Portfolio_3',
     },
     {
       title: 'Comment Model (Nested Comment System)',
