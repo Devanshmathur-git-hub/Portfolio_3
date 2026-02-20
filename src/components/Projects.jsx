@@ -99,8 +99,8 @@ const Projects = () => {
   ];
 
   return (
-    <section id="portfolio" className="py-20 md:py-32 bg-gray-100">
-      <div className="max-w-7xl mx-auto px-6 md:px-8">
+    <section id="portfolio" className="py-20 md:py-32 bg-gray-100 overflow-x-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
         {/* Section Title - Black Box */}
         <div className="flex justify-center mb-12">
           <div className="bg-black px-8 py-3 border-2 border-white">
@@ -252,13 +252,13 @@ const Projects = () => {
           ))}
         </div>
 
-        {/* More projects CTA */}
-        <div className="mt-16 flex justify-center">
+        {/* More projects CTA (full-width tap target on mobile) */}
+        <div className="mt-16 flex justify-center px-4 sm:px-0">
           <a
             href="https://github.com/Devanshmathur-git-hub?tab=repositories"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center px-8 py-3 bg-black text-white text-sm font-semibold border-2 border-black hover:bg-gray-900 transition-colors"
+            className="w-full sm:w-auto inline-flex items-center justify-center min-h-[44px] px-8 py-3 bg-black text-white text-sm font-semibold border-2 border-black hover:bg-gray-900 transition-colors"
           >
             For more projects, visit my GitHub
           </a>

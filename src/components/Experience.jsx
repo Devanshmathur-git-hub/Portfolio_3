@@ -3,7 +3,7 @@ const Experience = () => {
     {
       company: 'Insightful Technologies',
       role: 'Full-Stack Developer Intern',
-      period: 'Feb 2026 – April 2026',
+      period: 'February 2026 – April 2026',
       location: 'Noida, Uttar Pradesh, India',
       responsibilities: [
         'Architected and delivered production-ready full-stack features using React.js, Node.js, Express.js, and MongoDB',
@@ -15,7 +15,7 @@ const Experience = () => {
     {
       company: 'AniXon',
       role: 'Junior Frontend Web Developer',
-      period: 'Jun 2025 – December 2025',
+      period: 'June 2025 – December 2025',
       location: 'Gwalior, Madhya Pradesh, India',
       responsibilities: [
         'Built responsive UI components using React.js, HTML5, and CSS3',
@@ -27,7 +27,7 @@ const Experience = () => {
     {
       company: 'EduSkills Academy / AICTE',
       role: 'Python Full Stack Developer Virtual Intern',
-      period: 'Oct 2024 – Dec 2024',
+      period: 'October 2024 – December 2024',
       location: 'Remote',
       responsibilities: [
         'Developed full-stack applications using Python, Django/Flask, and MySQL',
@@ -39,7 +39,7 @@ const Experience = () => {
     {
       company: 'Google for Developers / EduSkills',
       role: 'Android Developer Virtual Intern',
-      period: 'Jan 2025 – Mar 2025',
+      period: 'January 2025 – March 2025',
       location: 'Remote',
       responsibilities: [
         'Built Android applications using Java and Firebase',
@@ -51,7 +51,7 @@ const Experience = () => {
     {
       company: 'Google Developer Groups (GDG) ITM Gwalior',
       role: 'Campus Organizer',
-      period: 'Sep 2026 - Sept 2027',
+      period: 'September 2026 – September 2027',
       location: 'Gwalior, Madhya Pradesh, India',
       responsibilities: [
         'Launched GDG campus chapter',
@@ -64,7 +64,7 @@ const Experience = () => {
 
   return (
     <section id="experience" className="py-20 md:py-32 bg-gray-100">
-      <div className="max-w-4xl mx-auto px-6 md:px-8">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 md:px-8">
         {/* Section Title - Black Box */}
         <div className="flex justify-center mb-12">
           <div className="bg-black px-8 py-3 border-2 border-white">

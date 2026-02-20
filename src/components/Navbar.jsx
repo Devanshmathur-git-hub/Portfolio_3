@@ -13,7 +13,7 @@ const Navbar = () => {
   };
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-black h-12 md:h-14 flex items-center">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-black h-12 md:h-14 flex items-center pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
         <div className="flex items-center justify-end h-full">
           {/* Desktop Menu */}
@@ -44,10 +44,11 @@ const Navbar = () => {
             </button>
           </div>
 
-          {/* Mobile Menu Button */}
+          {/* Mobile Menu Button (44px touch target) */}
           <button
-            className="md:hidden text-white"
+            className="md:hidden text-white min-w-[44px] min-h-[44px] flex items-center justify-center -mr-2"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+            aria-label={isMobileMenuOpen ? 'Close menu' : 'Open menu'}
           >
             {isMobileMenuOpen ? (
               <FaTimes size={20} />
@@ -57,30 +58,30 @@ const Navbar = () => {
           </button>
         </div>
 
-        {/* Mobile Menu */}
+        {/* Mobile Menu (44px min touch targets) */}
         {isMobileMenuOpen && (
-          <div className="md:hidden absolute top-full left-0 right-0 bg-black border-t border-gray-800 py-4 space-y-3 px-4">
+          <div className="md:hidden absolute top-full left-0 right-0 bg-black border-t border-gray-800 py-3 space-y-1 px-4">
             <button
               onClick={() => scrollToSection('about')}
-              className="block w-full text-left text-white hover:text-gray-300 transition-colors py-2"
+              className="block w-full text-left text-white hover:text-gray-300 transition-colors min-h-[44px] flex items-center px-2"
             >
               About me
             </button>
             <button
               onClick={() => scrollToSection('skills')}
-              className="block w-full text-left text-white hover:text-gray-300 transition-colors py-2"
+              className="block w-full text-left text-white hover:text-gray-300 transition-colors min-h-[44px] flex items-center px-2"
             >
               Skills
             </button>
             <button
               onClick={() => scrollToSection('portfolio')}
-              className="block w-full text-left text-white hover:text-gray-300 transition-colors py-2"
+              className="block w-full text-left text-white hover:text-gray-300 transition-colors min-h-[44px] flex items-center px-2"
             >
               Portfolio
             </button>
             <button
               onClick={() => scrollToSection('contact')}
-              className="block w-full bg-white text-black px-4 py-2 border border-black font-semibold hover:bg-gray-200 transition-colors text-center"
+              className="block w-full bg-white text-black px-4 min-h-[44px] flex items-center justify-center border border-black font-semibold hover:bg-gray-200 transition-colors"
             >
               CONTACT ME
             </button>

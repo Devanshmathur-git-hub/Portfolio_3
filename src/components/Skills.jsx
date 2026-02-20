@@ -61,7 +61,7 @@ const Skills = () => {
 
   return (
     <section id="skills" className="py-20 md:py-32 bg-gray-100">
-      <div className="max-w-6xl mx-auto px-6 md:px-8">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 md:px-8">
         {/* Section Title - Black Box */}
         <div className="flex justify-center mb-12">
           <div className="bg-black px-8 py-3 border-2 border-white">

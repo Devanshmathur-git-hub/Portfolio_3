@@ -16,7 +16,7 @@ const About = () => {
 
   return (
     <section id="about" className="py-20 md:py-32 bg-gray-100">
-      <div className="max-w-4xl mx-auto px-6 md:px-8">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 md:px-8">
         {/* Section Title - Black Box */}
         <div className="flex justify-center mb-12">
           <div className="bg-black px-8 py-3 border-2 border-white">
@@ -33,23 +33,23 @@ const About = () => {
           </p>
         </div>
 
-        {/* Action Buttons */}
-        <div className="flex justify-center space-x-4">
+        {/* Action Buttons (stack on narrow screens, 44px min touch targets) */}
+        <div className="flex flex-wrap justify-center gap-3 sm:gap-4">
           <button
             onClick={downloadCV}
-            className="bg-black text-white px-6 py-3 border-2 border-white font-semibold hover:bg-gray-800 transition-colors flex items-center space-x-2"
+            className="min-h-[44px] bg-black text-white px-6 py-3 border-2 border-white font-semibold hover:bg-gray-800 transition-colors flex items-center justify-center space-x-2"
           >
             <span>Download CV</span>
-            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg className="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
             </svg>
           </button>
           <button
             onClick={() => scrollToSection('contact')}
-            className="bg-black text-white px-6 py-3 border-2 border-white font-semibold hover:bg-gray-800 transition-colors flex items-center space-x-2"
+            className="min-h-[44px] bg-black text-white px-6 py-3 border-2 border-white font-semibold hover:bg-gray-800 transition-colors flex items-center justify-center space-x-2"
           >
             <span>Contact</span>
-            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg className="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
             </svg>
           </button>
